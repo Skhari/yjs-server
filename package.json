@@ -1,0 +1,7 @@
+{
+  "name": "yjs-signaling-server",
+  "version": "1.0",
+  "scripts": {
+    "start": "npx y-webrtc-signaling"
+  }
+}
